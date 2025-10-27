@@ -1,0 +1,64 @@
+<!-- Q1 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Assignment Result</title>
+    <link rel="stylesheet" href="app.js">
+</head>
+<body>
+
+    <script>
+        let a = 10;
+        function displayResult(operation, currentValue, newValue) {
+            document.write(`
+                <p>
+                    The value of ${operation} is: ${currentValue} <br>
+                    Now the value of a is: ${newValue}
+                </p>
+                <hr style="border-top: dotted 1px;" />
+            `);
+        }
+        document.write("<h2>Result:</h2>");
+        document.write("<p>The value of a is: " + a + "</p>");
+        document.write("<hr style='border-top: dotted 1px;' />");
+
+        // --- Pre-Increment (++) ---
+        let resultPreIncrement = ++a;
+        displayResult("++a", resultPreIncrement, a);
+
+
+        // --- Post-Increment (a++) ---
+        let resultPostIncrement = a++;
+        displayResult("a++", resultPostIncrement, a);
+
+
+        // --- Pre-Decrement (--) ---
+        let resultPreDecrement = --a;
+        displayResult("--a", resultPreDecrement, a);
+
+
+        // --- Post-Decrement (a--) ---
+        let resultPostDecrement = a--;
+        displayResult("a--", resultPostDecrement, a);
+    </script>
+
+</body>
+</html>
+
+<!-- Q2
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var a = 2, b = 1;
+        var result = --a - --b + ++b + b--;
+    </script>
+</body>
+</html> -->
+
